@@ -20,7 +20,12 @@
 		<transition>&#13;
 			<from>2</from>&#13;
 			<to>2</to>&#13;
-			<read>0; 1;</read>&#13;
+			<read>0</read>&#13;
+		</transition>&#13;
+		<transition>&#13;
+			<from>2</from>&#13;
+			<to>2</to>&#13;
+			<read>1</read>&#13;
 		</transition>&#13;
 		<transition>&#13;
 			<from>1</from>&#13;
